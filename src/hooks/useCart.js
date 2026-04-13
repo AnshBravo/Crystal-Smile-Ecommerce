@@ -1,1 +1,11 @@
-﻿export default function useCart() { return {}; }
+﻿import { CartContext } from "../context/CartContext";
+import { useContext } from "react";
+
+export const useCart = () => {
+    const context = useContext(CartContext)
+  if (context === undefined){
+    throw new Error('useCart must be used with a CartProvider')
+  }
+
+  return context
+}
