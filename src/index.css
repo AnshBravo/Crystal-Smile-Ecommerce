@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-gold: #C9A96E;
+    --color-gold-light: #E8D5B0;
+    --color-off-white: #FAFAF8;
+  }
+   body {
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
