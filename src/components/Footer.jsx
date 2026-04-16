@@ -2,6 +2,7 @@
 import { motion } from 'framer-motion'
 import { fadeUp } from '../utils/animations'
 import { SiInstagram, SiTiktok, SiPinterest, SiYoutube } from 'react-icons/si'
+import logo from '../assets/logo/crystal smile logo.png'
 
 const socials = [
   { social: 'Instagram', link: 'https://instagram.com', icon: SiInstagram },
@@ -39,18 +40,13 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-6">
         
         {/* Main Footer Content */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-12 mb-16">
           
           {/* Brand Column */}
           <div className="lg:col-span-2">
-            <Link to="/" className="inline-block mb-6">
-              <h2 
-                className="text-2xl tracking-tight text-[#1A1A1A]"
-                style={{ fontFamily: 'Cormorant Garamond, serif' }}
-              >
-                Crystal<span className="italic font-light text-[#C9A96E]">Smile</span>
-              </h2>
-            </Link>
+            <Link to="/" className="text-2xl tracking-wider md:tracking-[0.3em] uppercase font-light text-[#1A1A1A]" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
+                      Crystal <img src={logo} alt="shiny shards" className="w-15 h-15 object-contain inline-block -ml-5"/>Smile
+                    </Link>
             <p className="text-sm text-[#6B6B6B] leading-relaxed max-w-sm mb-8">
               Elevating your daily dental ritual with professional-grade formulas 
               and sustainable design. Created by experts for a brighter, more 
@@ -117,7 +113,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-[#E8E8E4] pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="border-t border-[#E8E8E4] pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-[11px] text-[#6B6B6B] tracking-wide uppercase">
             © {currentYear} Crystal Smile. All Rights Reserved.
           </p>

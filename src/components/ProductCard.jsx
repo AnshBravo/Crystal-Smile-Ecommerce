@@ -104,8 +104,8 @@ const ProductCard = ({ product }) => {
         <div className="flex justify-between items-start">
           <div>
             <p className="text-[10px] text-[#6B6B6B] uppercase tracking-widest mb-1">{product.brand}</p>
-            <Link to={`/products/${product.id}`}>
-              <h3 className="text-sm font-medium text-[#1A1A1A] hover:text-[#C9A96E] transition-colors">
+            <Link to={`/products/${product.id}`} className="block min-w-0">
+              <h3 className="text-sm font-medium text-[#1A1A1A] hover:text-[#C9A96E] transition-colors truncate">
                 {product.name}
               </h3>
             </Link>

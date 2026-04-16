@@ -2,6 +2,9 @@
 import { motion } from 'framer-motion'
 import { fadeUp, fadeIn, staggerContainer, scaleIn } from '../utils/animations'
 import products from '../data/products.json'
+import after from '../assets/images/after using crystal smile.png'
+import before from '../assets/images/before.png'
+
 
 const LandingPage = () => {
   const featured = products.filter(p => p.featured)
@@ -17,7 +20,7 @@ const LandingPage = () => {
     <div className="bg-white">
 
       {/* ── HERO ── */}
-      <section className="relative h-[92vh] overflow-hidden">
+      <section className="relative h-[70vh] md:h-[92vh] overflow-hidden">
         <motion.img
           variants={fadeIn}
           initial="hidden"
@@ -42,7 +45,7 @@ const LandingPage = () => {
           </motion.p>
           <motion.h1
             variants={fadeUp}
-            className="text-5xl md:text-7xl lg:text-8xl font-light text-white mb-6 leading-tight"
+            className="text-4xl md:text-6xl lg:text-8xl font-light text-white mb-6 leading-tight"
             style={{ fontFamily: 'Cormorant Garamond, serif' }}
           >
             Smile Brighter,<br />Live Beautiful
@@ -53,7 +56,7 @@ const LandingPage = () => {
           >
             Professional-grade <strong>dental care</strong> crafted for your everyday ritual
           </motion.p>
-          <motion.div variants={fadeUp} className="flex gap-4">
+          <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-4">
             <Link
               to="/products"
               className="bg-white text-[#1A1A1A] text-xs tracking-widest uppercase px-8 py-4 hover:bg-[#C9A96E] hover:text-white transition-colors duration-300"
@@ -142,9 +145,12 @@ const LandingPage = () => {
                   {product.bestseller && (
                     <p className="text-[10px] tracking-widest uppercase text-[#C9A96E]">Bestseller</p>
                   )}
+                  
                   <h3 className="text-sm font-medium text-[#1A1A1A] group-hover:text-[#C9A96E] transition-colors">
                     {product.name}
                   </h3>
+            
+                 
                   <p className="text-xs text-[#6B6B6B]">{product.brand}</p>
                   <div className="flex items-center gap-2 pt-1">
                     <p className="text-sm font-medium text-[#1A1A1A]">₹{product.price}</p>
@@ -194,7 +200,7 @@ const LandingPage = () => {
           </motion.div>
 
           <motion.div
-            className="grid grid-cols-2 md:grid-cols-5 gap-4"
+            className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4"
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
@@ -204,7 +210,7 @@ const LandingPage = () => {
               <motion.div key={cat.slug} variants={scaleIn}>
                 <Link
                   to={`/products?category=${cat.slug}`}
-                  className="group flex flex-col items-center text-center p-8 bg-amber-50/10 border border-[#E8E8E4] hover:border-[#C9A96E] transition-colors duration-300 block"
+                  className="group flex flex-col items-center text-center p-8 bg-amber-50/10 border border-[#E8E8E4] hover:border-[#C9A96E] transition-colors duration-300"
                 >
                   <motion.div
                     className="w-12 h-12 rounded-full bg-[#FAFAF8] border border-[#E8E8E4] group-hover:border-[#C9A96E] group-hover:bg-[#C9A96E]/10 transition-colors duration-300 mb-4 flex items-center justify-center"
@@ -281,25 +287,25 @@ const LandingPage = () => {
           </motion.div>
 
           <motion.div
-            className="relative grid grid-cols-2 gap-2"
+            className="relative grid grid-cols-1 sm:grid-cols-2 gap-2"
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <motion.div variants={fadeUp} className="aspect-[3/4] bg-[#FAFAF8] overflow-hidden relative">
+            <motion.div variants={fadeUp} className="aspect-3/4 bg-[#FAFAF8] overflow-hidden relative">
               <img
-                src="https://images.unsplash.com/photo-1606206873764-fd15e242e2f3?w=400"
+                src={before}
                 alt="Before"
-                className="w-full h-full object-cover grayscale"
+                className="w-full h-full object-cover"
               />
               <div className="absolute bottom-4 left-4 bg-white/90 px-3 py-1">
                 <p className="text-[10px] tracking-widest uppercase text-[#6B6B6B]">Before</p>
               </div>
             </motion.div>
-            <motion.div variants={fadeUp} className="aspect-[3/4] bg-[#FAFAF8] overflow-hidden relative">
+            <motion.div variants={fadeUp} className="aspect-3/4 bg-[#FAFAF8] overflow-hidden relative">
               <img
-                src="https://images.unsplash.com/photo-1606206873764-fd15e242e2f3?w=400"
+                src={after}
                 alt="After"
                 className="w-full h-full object-cover"
               />
@@ -432,7 +438,7 @@ const LandingPage = () => {
           </p>
           <form
             onSubmit={(e) => e.preventDefault()}
-            className="flex gap-0 max-w-md mx-auto"
+            className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto"
           >
             <input
               type="email"
@@ -441,7 +447,7 @@ const LandingPage = () => {
             />
             <button
               type="submit"
-              className="bg-[#1A1A1A] text-white text-xs tracking-widest uppercase px-6 py-3 hover:bg-[#C9A96E] transition-colors duration-300 whitespace-nowrap"
+              className="w-full sm:w-auto bg-[#1A1A1A] text-white text-xs tracking-widest uppercase px-6 py-3 hover:bg-[#C9A96E] transition-colors duration-300 whitespace-nowrap"
             >
               Subscribe
             </button>

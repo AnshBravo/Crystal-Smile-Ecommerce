@@ -1,6 +1,11 @@
 @import "tailwindcss";
 
 @layer base {
+  html, body {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+
   :root {
     --color-gold: #C9A96E;
     --color-gold-light: #E8D5B0;
@@ -11,5 +16,13 @@
   }
   h1, h2, h3 {
     font-family: 'Cormorant Garamond', serif;
+  }
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px white inset !important;
+    -webkit-text-fill-color: #1A1A1A !important;
+    transition: background-color 5000s ease-in-out 0s;
   }
 }

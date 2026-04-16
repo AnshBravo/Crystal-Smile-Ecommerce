@@ -9,6 +9,21 @@ import CheckoutPage from './pages/CheckoutPage'
 import OrderConfirmedPage from './pages/OrderConfirmedPage'
 import LoginPage from './pages/LoginPage'
 import ProfilePage from './pages/ProfilePage'
+import { useAuth } from './context/AuthContext'
+
+const ProtectedRoute = ({ children }) => {
+  const { user, loading } = useAuth()
+  if(loading) return null
+  if(!user) return <Navigate to="/login" />
+  return children
+}
+
+const PublicOnlyRoute = ({ children }) => {
+  const { user, loading } = useAuth()
+  if(loading) return null
+  if(user) return <Navigate to="/" />
+  return children
+}
 
 function App() {
   return (
@@ -16,18 +31,26 @@ function App() {
       <Navbar />
       <main className="pt-23.75">
         <Routes>
+          {/* Public */}
           <Route path="/" element={<LandingPage />} />
-          <Route path="/products" element={<ProductsPage />} />
-          <Route path="/products/:id" element={<ProductDetailPage />} />
-          <Route path="/cart" element={<CartPage />} />
-          <Route path="/checkout" element={<CheckoutPage />} />
-          <Route path="/order-confirmed" element={<OrderConfirmedPage />} />
-          <Route path="/login" element={<LoginPage />} />
-          <Route path="/profile" element={<ProfilePage />} />
+          <Route path="/login" element={
+            <PublicOnlyRoute>
+              <LoginPage />
+            </PublicOnlyRoute>
+          } />
+
+          {/* Protected */}
+          <Route path="/products" element={<ProtectedRoute><ProductsPage /></ProtectedRoute>} />
+          <Route path="/products/:id" element={<ProtectedRoute><ProductDetailPage /></ProtectedRoute>} />
+          <Route path="/cart" element={<ProtectedRoute><CartPage /></ProtectedRoute>} />
+          <Route path="/checkout" element={<ProtectedRoute><CheckoutPage /></ProtectedRoute>} />
+          <Route path="/order-confirmed" element={<ProtectedRoute><OrderConfirmedPage /></ProtectedRoute>} />
+          <Route path="/profile" element={<ProtectedRoute><ProfilePage /></ProtectedRoute>} />
+
           <Route path="*" element={<Navigate to="/" />} />
         </Routes>
       </main>
-      <Footer/>
+      <Footer />
     </Router>
   )
 }

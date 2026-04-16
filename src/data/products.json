@@ -9,11 +9,12 @@
     "rating": 4.8,
     "reviews": 234,
     "stock": 50,
-    "image": "https://images.unsplash.com/photo-1559590236-02a0fc5e8b5b?w=400",
+    "image": "/src/assets/images/Premium toothpaste.png",
     "description": "Advanced whitening formula with fluoride protection. Removes stains and strengthens enamel for a brighter smile in 2 weeks.",
     "tags": ["whitening", "fluoride", "enamel protection"],
     "featured": true,
-    "bestseller": true
+    "bestseller": true,
+    "wishlisted": false
   },
   {
     "id": "2",
@@ -25,11 +26,12 @@
     "rating": 4.9,
     "reviews": 512,
     "stock": 30,
-    "image": "https://images.unsplash.com/photo-1559590236-02a0fc5e8b5b?w=400",
+    "image": "/src/assets/images/electric toothbrush.png",
     "description": "Sonic vibration technology with 40,000 strokes per minute. Includes 3 brush heads and 4 cleaning modes.",
     "tags": ["electric", "sonic", "rechargeable"],
     "featured": true,
-    "bestseller": true
+    "bestseller": true,
+    "wishlisted": false
   },
   {
     "id": "3",
@@ -41,11 +43,12 @@
     "rating": 4.6,
     "reviews": 189,
     "stock": 45,
-    "image": "https://images.unsplash.com/photo-1606206873764-fd15e242e2f3?w=400",
+    "image": "/src/assets/images/whitening strips.png",
     "description": "Professional grade whitening strips. 28 strips for 14 days of treatment. Gentle on enamel, tough on stains.",
     "tags": ["whitening", "strips", "professional"],
     "featured": true,
-    "bestseller": false
+    "bestseller": false,
+    "wishlisted": false
   },
   {
     "id": "4",
@@ -57,11 +60,12 @@
     "rating": 4.5,
     "reviews": 98,
     "stock": 60,
-    "image": "https://images.unsplash.com/photo-1631390243107-4b7c5b7c4a4a?w=400",
+    "image": "/src/assets/images/mouthwash.png",
     "description": "Alcohol-free antibacterial mouthwash with arctic mint flavor. Kills 99.9% of bacteria and freshens breath for 12 hours.",
     "tags": ["mouthwash", "antibacterial", "alcohol-free"],
     "featured": false,
-    "bestseller": true
+    "bestseller": true,
+    "wishlisted": false
   },
   {
     "id": "5",
@@ -73,11 +77,12 @@
     "rating": 4.4,
     "reviews": 76,
     "stock": 100,
-    "image": "https://images.unsplash.com/photo-1606206873764-fd15e242e2f3?w=400",
+    "image": "/src/assets/images/dental floss dispenser.png",
     "description": "Ultra-thin silk floss with mint coating. Glides easily between teeth without shredding. 50m per pack.",
     "tags": ["floss", "silk", "mint"],
     "featured": false,
-    "bestseller": false
+    "bestseller": false,
+    "wishlisted": false
   },
   {
     "id": "6",
@@ -89,11 +94,12 @@
     "rating": 4.3,
     "reviews": 143,
     "stock": 80,
-    "image": "https://images.unsplash.com/photo-1559590236-02a0fc5e8b5b?w=400",
+    "image": "/src/assets/images/bamboo toothbrush.png",
     "description": "Eco-friendly bamboo toothbrush with soft charcoal-infused bristles. Biodegradable handle, pack of 4.",
     "tags": ["bamboo", "eco-friendly", "charcoal"],
     "featured": false,
-    "bestseller": false
+    "bestseller": false,
+    "wishlisted": false
   },
   {
     "id": "7",
@@ -105,11 +111,12 @@
     "rating": 4.5,
     "reviews": 167,
     "stock": 40,
-    "image": "https://images.unsplash.com/photo-1559590236-02a0fc5e8b5b?w=400",
+    "image": "/src/assets/images/charcoal toothpaste.png",
     "description": "Activated charcoal toothpaste that deeply removes stains and detoxifies. Natural ingredients, no harsh chemicals.",
     "tags": ["charcoal", "natural", "whitening"],
     "featured": true,
-    "bestseller": false
+    "bestseller": false,
+    "wishlisted": false
   },
   {
     "id": "8",
@@ -121,11 +128,12 @@
     "rating": 4.7,
     "reviews": 321,
     "stock": 25,
-    "image": "https://images.unsplash.com/photo-1606206873764-fd15e242e2f3?w=400",
+    "image": "/src/assets/images/teeth whitening kit.png",
     "description": "Complete teeth whitening kit with LED accelerator light, 3 whitening gels, and mouth tray. Visible results in 7 days.",
     "tags": ["whitening", "LED", "professional kit"],
     "featured": true,
-    "bestseller": true
+    "bestseller": true,
+    "wishlisted": false
   },
   {
     "id": "9",
@@ -137,11 +145,12 @@
     "rating": 4.6,
     "reviews": 88,
     "stock": 70,
-    "image": "https://images.unsplash.com/photo-1559590236-02a0fc5e8b5b?w=400",
+    "image": "/src/assets/images/kids-toothpaste.png",
     "description": "Gentle fluoride toothpaste for kids aged 3-12. Strawberry flavor, no artificial colors, safe to swallow.",
     "tags": ["kids", "fluoride", "strawberry"],
     "featured": false,
-    "bestseller": false
+    "bestseller": false,
+    "wishlisted": false
   },
   {
     "id": "10",
@@ -153,11 +162,11 @@
     "rating": 4.8,
     "reviews": 256,
     "stock": 20,
-    "image": "https://images.unsplash.com/photo-1606206873764-fd15e242e2f3?w=400",
+    "image": "/src/assets/images/dental floss dispenser.png",
     "description": "Professional water flosser with 10 pressure settings. Ideal for braces, implants, and bridges. 600ml tank.",
     "tags": ["water flosser", "orthodontic", "rechargeable"],
     "featured": false,
-    "bestseller": true
+    "bestseller": true,
+    "wishlisted": false
   }
 ]
-
